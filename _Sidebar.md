@@ -1,2 +1,2 @@
 # Matchup API 
-## (Java Spring Web Services and MySQL )
+(Java Spring Web Services and MySQL )
